@@ -6,6 +6,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Automation</title>
         <item>
+            <title>0.3.11</title>
+            <pubDate>Tue, 01 Dec 2026 11:35:57 +0000</pubDate>
+            <sparkle:version>1029</sparkle:version>
+            <sparkle:shortVersionString>0.3.11</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<p>Automation 0.3.11</p>
+]]></description>
+            <enclosure url="https://github.com/andy-sheng/phone-use-releases/releases/download/automation-v0.3.11/automation-0.3.11-arm64.zip" length="137378939" type="application/octet-stream" sparkle:edSignature="qOJSI3pFuK4+iKMJcgiZTJFW1Xzw6oRRMXmESOORoWoYBzbEsb6DUu3+9X3EoZE9OCJ7pQTpDw7vEJ0Q71IDBQ=="/>
+        </item>
+        <item>
             <title>0.3.9</title>
             <pubDate>Tue, 24 Nov 2026 02:57:57 +0000</pubDate>
             <sparkle:version>1025</sparkle:version>
@@ -27,20 +38,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/andy-sheng/phone-use-releases/releases/download/automation-v0.3.6/automation-0.3.6-arm64.zip" length="136394383" type="application/octet-stream" sparkle:edSignature="Fc12+bCyT3gjLLpL3ijGLKc+CmbGqhvuYiiX9/ux3Ow7lxZ/9Tr5iJ0M1m7MvETJHdgmKh3tTumWpo6WwOHJCg=="/>
         </item>
-        <item>
-            <title>0.3.5</title>
-            <pubDate>Sat, 21 Nov 2026 09:26:04 +0000</pubDate>
-            <sparkle:version>1013</sparkle:version>
-            <sparkle:shortVersionString>0.3.5</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<p>Automation 0.3.5</p>
-]]></description>
-            <enclosure url="https://github.com/andy-sheng/phone-use-releases/releases/download/automation-v0.3.5/automation-0.3.5-arm64.zip" length="136295149" type="application/octet-stream" sparkle:edSignature="k8trRzTPFomN08ErBB0hj2bLsKM0XRnioe99oFucJiXVSNshJhRBLu2D7wDm09nmPTIyyq5IxJ27nrvtG6d/CQ=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: mX5oQ+zEUFT/50LnCvEmZcWTMOn/U0+wm7R9LfM2OxlWQ7Emn3w+zIiaGbErDFCVlOWIsIePc0iwe1zVXGUYCQ==
-length: 2810
+edSignature: C7yBdludvUOD2a8bxImsiPVam6rSpydorZLZ4/tZzgj7Ejtrx9HNRY3SqN8rlTlFQaFiD8JihVvJ7KNAXnYsDQ==
+length: 2815
 -->
