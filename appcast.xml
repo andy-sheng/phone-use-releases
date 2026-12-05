@@ -6,6 +6,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>phone-use</title>
         <item>
+            <title>0.3.18</title>
+            <pubDate>Sat, 05 Dec 2026 10:46:35 +0000</pubDate>
+            <sparkle:version>1032</sparkle:version>
+            <sparkle:shortVersionString>0.3.18</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<p>PhoneUse 0.3.18</p>
+]]></description>
+            <enclosure url="https://github.com/andy-sheng/phone-use-releases/releases/download/v0.3.18/phone-use-0.3.18-arm64.zip" length="129478729" type="application/octet-stream" sparkle:edSignature="TRI819ZdpAmrpcDsfvXPv1PGH1PjLq5bSa4rASQ0iQvAp5wjaVAEd1VC+/KOF0p5GfHU9jHf6F86jjWw7mGlBQ=="/>
+        </item>
+        <item>
             <title>0.3.17</title>
             <pubDate>Tue, 01 Dec 2026 11:52:48 +0000</pubDate>
             <sparkle:version>1030</sparkle:version>
@@ -27,20 +38,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/andy-sheng/phone-use-releases/releases/download/v0.3.16/phone-use-0.3.16-arm64.zip" length="127776693" type="application/octet-stream" sparkle:edSignature="NfyQ5UZJQcQPZpbGwXV+h8wE+P3Brpz79bBeMgS3kXc7+RiPpyzaipJAHt6JOaA6v5VAjtx6O3ly3Em3g+LqBw=="/>
         </item>
-        <item>
-            <title>0.3.14</title>
-            <pubDate>Tue, 24 Nov 2026 02:48:25 +0000</pubDate>
-            <sparkle:version>1024</sparkle:version>
-            <sparkle:shortVersionString>0.3.14</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<p>PhoneUse 0.3.14</p>
-]]></description>
-            <enclosure url="https://github.com/andy-sheng/phone-use-releases/releases/download/v0.3.14/phone-use-0.3.14-arm64.zip" length="86633588" type="application/octet-stream" sparkle:edSignature="SR6LsEeLSKvNg86TV1misB4fPQPCZfDBNcqdFTJ/PPMtQ7+dk5eN1oXrGrJyaxlhtA8Q7jIbdEhse8hLvpB4DQ=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 7X/Zxg4zkuqojfVxr/PPc90nxLBfnYZMQvp+rmxj8HbNCxFySO1UHM8rFMKyjw990LnN7zO4wLCgP5OpMMhlBQ==
-length: 2798
+edSignature: R2o+BOtsgFaMwgQkbQknQzJbawzT7bdjLntfzRi4yFi9Ud0K5X6CXFYrGrTTCIb+XuEaGVIeBMa9zjTOo7JKBg==
+length: 2799
 -->
